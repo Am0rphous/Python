@@ -1,5 +1,11 @@
 # 🐍 P y t h o n
 - free ebook [Automate the Boring Stuff with Python ](https://automatetheboringstuff.com/)
+- Locate python binary on windows. Is it added to PATH?
+  ```powershell
+  where.exe python
+  Get-Command python
+  python -0p
+  ```
 - `mkenv` = make environment (python). Run the command below to create a virtuel environment in python. Saves timeeeee ⌛
 
   ```shell
